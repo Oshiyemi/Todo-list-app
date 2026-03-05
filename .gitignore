@@ -6,5 +6,16 @@ __v0_jsx-dev-runtime.ts
 # Common ignores
 node_modules/
 .next/
+.coverage/
+coverage/
+.vitest/
+*.tsbuildinfo
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 .env*.local
+.env.*
+!.env.example
 .DS_Store

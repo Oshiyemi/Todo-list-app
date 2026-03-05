@@ -18,21 +18,9 @@ export const metadata: Metadata = {
   title: 'Taskflow - Elegant To-Do App',
   description: 'A beautifully crafted to-do application with smooth animations and modern design.',
   icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+    icon: [{ url: '/new-icon.png', type: 'image/png' }],
+    shortcut: '/new-icon.png',
+    apple: '/new-icon.png',
   },
 }
 
