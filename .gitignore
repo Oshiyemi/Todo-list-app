@@ -6,10 +6,19 @@ __v0_jsx-dev-runtime.ts
 # Common ignores
 node_modules/
 .next/
+dist/
+.vite/
+.cache/
+.netlify/
 .coverage/
 coverage/
 .vitest/
 *.tsbuildinfo
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 .env
 .env.local
 .env.development.local
